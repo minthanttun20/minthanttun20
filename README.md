@@ -1,24 +1,37 @@
 # Hi, I'm MIN THANT TUN
 
-🛡️ **Aspiring Cybersecurity Professional** | 🎓 **MITB Student at Singapore Management University (SMU)**
-
+**Aspiring Security Engineer | Security Operations (SecOps) | MITB Student at Singapore Management University (SMU)**
 
 ## About Me
-I'm a CompTIA Security+ certified cybersecurity learner who is passionate about growing into a career in security. So far, I've been building my skills hands-on through SIEM deployment, threat detection, and incident response practice across 100+ simulated SOC scenarios. I also enjoy learning by building, including a cryptographic signature aggregation project that reduced IoT verification overhead from **O(N)** to **O(1)**.
 
-I'm currently pursuing my Master of IT in Business (MITB) at SMU, and I'm looking for an **entry-level Security Engineer or SOC Analyst role** where I can keep learning, contribute to a team, and grow my detection, monitoring, and incident response skills in a real-world environment.
+I'm a CompTIA Security+ certified cybersecurity learner currently pursuing my Master of IT in Business (MITB) at Singapore Management University (SMU).
 
-## 🎓 Education
-* **Master of IT in Business (MITB)** | Singapore Management University (SMU) | *Current*
-* **Bachelor of Computer Science (Cyber Security)** | University of Wollongong
-* **Diploma of Information Technology** | Singapore Institute of Management
+I'm particularly interested in **Security Engineering and Security Operations (SecOps)**, with a focus on building, configuring, and maintaining security systems to protect IT environments.
 
+I have hands-on experience with SIEM deployment, security monitoring, threat detection, log analysis, and incident response simulations using tools such as Wazuh. I also enjoy building security-focused projects, including an IoT authentication system using cryptographic signatures to improve verification efficiency.
+
+I'm currently looking for an **entry-level Security Engineer or Security Operations role**, where I can apply my technical skills, work with security technologies, and continue developing my experience in real-world security environments.
+
+## Education
+
+- **Master of IT in Business (MITB)** | Singapore Management University (SMU) | Current
+- **Bachelor of Computer Science (Cyber Security)** | University of Wollongong
+- **Diploma of Information Technology** | Singapore Institute of Management
 
 ## Current Focus
-* Pursuing MITB at **Singapore Management University**
+
+- Security Operations (SecOps)
+- SIEM Deployment and Security Monitoring
+- Threat Detection and Incident Response
+- Endpoint Security and System Hardening
+- Detection Engineering and Security Automation
 
 ## Security Projects
-* Coming Soon!!!
+
+- [Wazuh SIEM & Security Monitoring Lab](https://github.com/minthanttun20/WazuhSIEM-Deployment-Monitoring)
+- [Water Monitoring IoT Security ](https://github.com/minthanttun20/secure-iot-water-monitoring)
+
+
 
 
 ## Certifications
